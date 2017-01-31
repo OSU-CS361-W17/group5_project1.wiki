@@ -3,8 +3,8 @@
 As a user, I want to fire ammunition, so that I may attack the opposing player’s fleet. 
 
 ## **The Conversation**
-1. The selection of each tile’s coordinates fired at will correlate to the correct location on the grid.
-2. Marks on the grid will indicate where the user has fired at. 
+1. Write functions that correlate to the user's coordinates selected on the grid. A function will accept the coordinates upon clicking fire, which are then sent to update the game's status. The game's status is then updated and returned to a function.  
+2. Write functions that mark grid locations on the board that have been fired at. The function that accepts the coordinates fired 
 3. A mark on the grid will be red to indicate that a fire has hit an opponent’s ship
 4. A mark on the grid will be white to indicate that a fire missed the opponent’s ship. 
 
