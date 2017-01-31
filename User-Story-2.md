@@ -1,4 +1,4 @@
-# **Users Story 1**
+# **Users Story 2**
 ## **The Card**
 As a user, I want to fire ammunition, so that I may attack the opposing player’s fleet. 
 
