@@ -1,4 +1,4 @@
-# As a user, I want the drop-down list of ships to be placed onto the game board/grid dynamic, so that I know what ships can be placed onto the board/grid. 
+# As a user, I want the ship drop-down list to reflect the ships that I have not placed onto the board, so that I know what ships are left to be placed. 
 
 ## The Conversation
 1. Have the drop-down initially reflect the user’s inventory of ships in accordance with game rules (specified above)
