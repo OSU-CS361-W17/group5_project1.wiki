@@ -11,10 +11,9 @@ As a user, I want to fire ammunition, so that I may attack the opposing player�
 6. A fire that misses an opponent's ship is marked on the grid with a green tile. 
 
 ## **The Confirmation**
-All tiles will be fired at to test each of the following responses, and to verify that the user can affect only one tile:
+All tiles will be fired at to test each of the following responses, and to verify that the user can affect only one tile after each fire:
 * The x,y coordinates the user selected with the drop-down menu reflect the correct tile on the grid. A pass condition is when all tiles can be successfully selected upon being fired at. A fail condition is when a tile cannot be successfully selected after being fired at.
 * Verify that the fire button performs an actual firing at the tile after being clicked. A pass condition is when all tiles are fired at after clicking fire. A fail condition is when a tile is not fired at after clicking fire. 
 * Upon hitting the opponent's ship, the user will continue firing until a miss occurs. A pass condition is when a tile is hit, the user is allowed to perform another fire. A fail condition is when a user is not allowed to perform another fire after hitting a ship. 
-*  To test that the tile becomes red to signify hitting an opponent’s ship. A pass condition is when all tiles indicate red after hitting an opponent’s ship. A fail condition is when a marker is not red, but an opponent’s ship is occupying the tile. 
-*  To test that the tile becomes green to signify missing an opponent’s ship. A pass condition is when all tiles indicate green after missing an opponent’s ship. A fail condition is when a marker is not green, but an opponent’s ship is not occupying the tile. 
-
+*  To test that the tile becomes red to signify hitting an opponent’s ship. A pass condition is when all tiles indicate red after hitting an opponent’s ship. A fail condition is when a tile is not red, but an opponent’s ship is occupying the tile. 
+*  To test that the tile becomes green to signify missing an opponent’s ship. A pass condition is when all tiles indicate green after missing an opponent’s ship. A fail condition is when a tile is not green, but an opponent’s ship is not occupying the tile. 
